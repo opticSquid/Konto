@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: accountservice
+  r2dbc:
+    url: r2dbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:postgres}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:test_pass}
+
+server:
+  port: 2001
