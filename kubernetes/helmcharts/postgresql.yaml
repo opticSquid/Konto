@@ -1,0 +1,26 @@
+primary:
+  persistence:
+    size: 1Gi
+  resources:
+    requests:
+      cpu: 0.1
+      memory: 128Mi
+    limits:
+      cpu: 0.2
+      memory: 256Mi
+
+global:
+  defaultStorageClass: "local-path"
+
+metrics:
+  enabled: false
+  resourcesPreset: "nano"
+
+readReplicas:
+  replicaCount: 0
+  resourcesPreset: "nano"
+
+# global:
+#  postgresql:
+#    auth:
+#      postgresPassword: "password"
