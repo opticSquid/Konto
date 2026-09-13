@@ -10,11 +10,11 @@ import lombok.Getter;
 
 @Getter
 @Builder
-@Table(name = "accounts", schema = "individual_customers")
+@Table(name = "account_details", schema = "accounts")
 public class Account {
     @Id
-    private String accountId;
+    private String accountNumber;
     private BigInteger customerId;
-    private String branchCode;
+    private BigInteger opsId;
 
 }

@@ -12,7 +12,7 @@ import lombok.Getter;
 
 @Getter
 @Builder
-@Table(name = "customers", schema = "individual_customers")
+@Table(name = "individual_customer_details", schema = "accounts")
 public class Customer {
     @Id
     private BigInteger customerId;
@@ -23,13 +23,14 @@ public class Customer {
     private String phoneNumber;
     private Optional<String> email;
     private EmploymentStatus employmentStatus;
-    private String permanentAddress;
-    private String cityOrVillage;
-    private String state;
+    private Optional<String> flatNo;
+    private String buildingNo;
+    private String region;
+    private String province;
+    private String municipality;
     private String country;
     private Integer postalcode;
     private String nationalIdLoc;
     private String proofOfAddressLoc;
-    private String tinLoc;
 
 }
